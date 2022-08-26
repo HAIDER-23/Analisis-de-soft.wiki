@@ -1,7 +1,7 @@
 ####Planeacion
 * [Contrato](Contrato_App)
----------------------------
-*[cronograma](cronograma_App)
+
+**[cronograma](cronograma_App)
 -------------------
 ####Analisis
 -------------------
