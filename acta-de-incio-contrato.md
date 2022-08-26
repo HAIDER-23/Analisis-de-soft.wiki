@@ -1,0 +1,2 @@
+se da cabalidad al acta de inicio del contrato el 25 de agosto del 2022 a las 18:00 y finaliza firmado a las 20:00
+[acta-de-inicio](https://github.com/HAIDER-23/Analisis-de-soft/files/9428889/acta-de-inicio.PROYEC.docx)
