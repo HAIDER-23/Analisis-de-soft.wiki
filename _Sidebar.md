@@ -1,15 +1,15 @@
-####Planeacion
+#### Planeacion
 * [Contrato](Contrato_App)
-
 * [cronograma](cronograma_App)
+* [acta-de-incio](acta-de-incio-contrato)
 -------------------
-####Analisis
+#### Analisis
 -------------------
-####Diseño
+#### Diseño
 -------------------
-####Construccion 
+#### Construccion 
 -------------------
-####Pruebas
+#### Pruebas
 -------------------
-####Implentacion
+#### Implentacion
 -------------------
