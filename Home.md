@@ -1,2 +1,2 @@
-Welcome to the Analisis-de-soft wiki!
+EMPRESA DE INVENTARIOS DE PC'S
  
