@@ -2,6 +2,8 @@ El objetivo de este proyecto es el desarrollo de un aplicativo de inventarios de
 
 Sera desarrollado por Haider carrascal, estudiante de ingeniería de sistemas de la universidad central.
 
+El proyecto tendrá una duración de 3 meses , empezando desde el día 23 de Agosto del 2022 y finalizando el día 24 de Noviembre del 2022.
+
 
 
 
