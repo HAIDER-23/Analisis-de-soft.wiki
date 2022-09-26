@@ -11,21 +11,21 @@
 | Requerimiento  base  |
 | Precondiciones  | El usuario esta registrado en el sistema|
 | Postcondiciones | N/A |
-| Mockup| ![mockupInciarsesion]("C:\Users\haiid\OneDrive\Escritorio\Presentación1.png")
+| Mockup| ![Presentación1](https://user-images.githubusercontent.com/69486071/192387570-68972c07-ed03-4336-b1e8-6f662a70ce2e.png)
+
+
 
 ## Flujo
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Registrar los datos entrada |  |
+| 1. El sistema valida que los campos que no estén vacío y verificar que el usuario se encuentre en el sistema ,la contraseña solo se aceptan numeros ,nada de caracteres y caracteres especiales |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que la fecha de nacimiento menor a hoy|
-| | 5. Validar la fecha de cita sea mayor a hoy|
-| | 6. Validar el tipo de fecha según la edad
+
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
+| 1. El sistema señala el campo de texto que se encontrara vacío | 
 | 3. Los datos no son vacíos | 3.1. No almaceno  |
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de crear cita|
