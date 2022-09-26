@@ -1,17 +1,17 @@
-### Crear Cita 
+### Autenticar usuario 
 ## Identificación
 | Campo| Información|
 | -----| ---- |
-| Autor | Vinni - 17/03/2022 |
-| Nombre | Crear Cita |
-| Descripción | Crear una cita con los datos de nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita (Odontología, Medicina general y Medicina Pediátrica. ) |
-| Datos entrada| nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita |
+| Autor | Haider Carrascal - 26/09/2022 |
+| Nombre | Autenticar usuario |
+| Descripción | El sistema permite al usuario ingresar |
+| Datos entrada| nombre, numero de cedula |
 | Datos salida| N/A |
-| Actor | usuario |
+| Actor | administrador |
 | Requerimiento  base  |
-| Precondiciones  | N/A|
+| Precondiciones  | El usuario esta registrado en el sistema|
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos]([https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png%29%7C)
+| Mockup| ![mockupInciarsesion]("C:\Users\haiid\OneDrive\Escritorio\Presentación1.png")
 
 ## Flujo
 
