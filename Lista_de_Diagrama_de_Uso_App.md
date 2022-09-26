@@ -5,4 +5,4 @@
 |[RQ03](RQ03_App)|   |[x] Alta [ ] Media [ ] Baja|
 |[RQ04](RQ04_App)|   |[x] Alta [ ] Media [ ] Baja|
 |[RQ05](RQ05_App)|   |[x] Alta [ ] Media [ ] Baja|
-|[RQ06](RQ06_App)|   |[x] Alta [ ] Media [ ] Baja|
+|[RQ06](RQ06_App)|Generar Reporte   |[x] Alta [ ] Media [ ] Baja|
