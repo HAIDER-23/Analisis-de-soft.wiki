@@ -1,9 +1,9 @@
-### Autenticar usuario 
+### Generar Reporte
 ## Identificación
 | Campo| Información|
 | -----| ---- |
 | Autor | Haider Carrascal - 26/09/2022 |
-| Nombre | Autenticar usuario |
+| Nombre | Generar Reporte |
 | Descripción |El sistema  genera reporte |
 | Datos entrada| nombre, numero de cedula |
 | Datos salida| N/A |
