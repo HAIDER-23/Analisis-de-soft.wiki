@@ -2,3 +2,7 @@
 | :---   |      :---: |     ---:   |
 |[RQ01](RQ01_App)|Autenticar usuario |  Alta     |
 |[RQ02](RQ02_App)|   |[x] Alta [ ] Media [ ] Baja|
+|[RQ03](RQ03_App)|   |[x] Alta [ ] Media [ ] Baja|
+|[RQ04](RQ04_App)|   |[x] Alta [ ] Media [ ] Baja|
+|[RQ05](RQ05_App)|   |[x] Alta [ ] Media [ ] Baja|
+|[RQ06](RQ06_App)|   |[x] Alta [ ] Media [ ] Baja|
