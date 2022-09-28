@@ -1,15 +1,15 @@
-### Generar Reporte
+### Modificar Producto
 ## Identificación
 | Campo| Información|
 | -----| ---- |
 | Autor | Haider Carrascal - 26/09/2022 |
-| Nombre | Generar Reporte |
-| Descripción |El sistema  genera reporte |
-| Datos entrada| nombre, numero de cedula |
+| Nombre | Modificar Articulo |
+| Descripción |Modificar un producto del sistema |
+| Datos entrada|  |
 | Datos salida| N/A |
 | Actor | administrador |
 | Requerimiento  base  |
-| Precondiciones  | El usuario ingreso al sistema.|
+| Precondiciones  | Deben existir productos en el inventario|
 | Postcondiciones | El sistem genera reporte |
 | Mockup| 
 
