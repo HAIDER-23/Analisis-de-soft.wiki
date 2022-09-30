@@ -1,16 +1,16 @@
-### Generar Reporte
+### Listar Producto
 ## Identificación
 | Campo| Información|
 | -----| ---- |
 | Autor | Haider Carrascal - 26/09/2022 |
-| Nombre | Generar Reporte |
-| Descripción |El sistema  genera reporte |
-| Datos entrada| nombre, numero de cedula |
+| Nombre | Listar producto |
+| Descripción |El administrador lista los productos por medio de oprimir el botón "Listar" el administrador consigue la lista filtrada del producto o productos similares con el nombre, cantidades, precio por unidad,la cual puede imprimir por medio de un botón con icono de impresora que aparecerá después de oprimir el botón "Listar" al lado del producto en la columna. |
+| Datos entrada| N/A|
 | Datos salida| N/A |
 | Actor | administrador |
 | Requerimiento  base  |
-| Precondiciones  | El usuario ingreso al sistema.|
-| Postcondiciones | El sistem genera reporte |
+| Precondiciones  | N/A|
+| Postcondiciones | N/A |
 | Mockup| 
 
 
@@ -19,8 +19,8 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. El usuario inicia generacion de reporte |El sistema muestra opciones de consulta  |
-| 2. Hacer click sobre botón "informe"| 3. El sistema muestra los datos  |
+| 1. 1. Oprimir el botón "Listar" |2. Validar que hayan Producto en el inventario de bodega |
+| 3. Mostrar lista de los productos filtrados con su nombre, cantidades, precio por unidad|   |
 
 
 
@@ -28,4 +28,4 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 1.El usuario cancelar reporte. | 
+|  | 
