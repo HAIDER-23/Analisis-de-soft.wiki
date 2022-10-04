@@ -1,8 +1,8 @@
 | CODIGO | NOMBRE | 
 | :---   |      ---:   |
-|[RQ01](RQ01_App)|Autenticar usuario |
-|[RQ02](RQ02_App)|reportar existencia de cantidades de producto  |
-|[RQ03](RQ03_App)|Listar producto   |
-|[RQ04](RQ04_App)| Modificar producto  |
-|[RQ05](RQ05_App)|Eliminar Producto   |
-|[RQ06](RQ06_App)|Generar Reporte   |
+|[RQ001](RQ001_App)|Autenticar usuario |
+|[RQ002](RQ002_App)|reportar existencia de cantidades de producto  |
+|[RQ003](RQ003_App)|Listar producto   |
+|[RQ004](RQ004_App)| Modificar producto  |
+|[RQ005](RQ005_App)|Eliminar Producto   |
+|[RQ006](RQ006_App)|Generar Reporte   |
