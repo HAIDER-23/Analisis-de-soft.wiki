@@ -7,7 +7,7 @@
 * [Requerimientos](requerimientos_App)
 * [Acta de Requerimientos](Acta_de_Requerimientos_App)
 * [Lista de Diagrama de Uso](Lista_de_Diagrama_de_Uso_App)
-   
+* [diagrama de uso](Diagrama_de_Uso_App)   
 -------------------
 #### Diseño
 * [Diagrama de Actividades](Diagrama_de_Actividades_App)
