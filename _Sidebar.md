@@ -10,7 +10,7 @@
 * [diagrama de uso](Diagrama_de_Uso_App)   
 -------------------
 #### Diseño
-* [Diagrama de Actividades](Diagrama_de_Actividades_App)
+* [Diagrama de entidad relacion](Diagrama_de_entidad_App)
 * [Diagrama de Clases](Diagrama_de_CLases_App)
 * [Diagrama de Secuencia](Diagrama_de_Secuencia_App)
 -------------------
