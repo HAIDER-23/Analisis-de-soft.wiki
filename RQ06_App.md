@@ -4,13 +4,13 @@
 | -----| ---- |
 | Autor | Haider Carrascal - 26/09/2022 |
 | Nombre | Generar Reporte |
-| Descripción |El sistema  genera reporte |
+| Descripción |El sistema  genera reporte de inventario total,donde debe decir cantidad de productos totales,precio evaluado del inventario |
 | Datos entrada| nombre, numero de cedula |
 | Datos salida| N/A |
 | Actor | administrador |
 | Requerimiento  base  |
 | Precondiciones  | El usuario ingreso al sistema.|
-| Postcondiciones | El sistem genera reporte |
+| Postcondiciones | El sistema genera reporte |
 | Mockup| 
 
 
