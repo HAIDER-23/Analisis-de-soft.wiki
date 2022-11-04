@@ -1,4 +1,4 @@
-**El objetivo de este proyecto es el desarrollo de un aplicativo de inventarios de pc's que permita a los usuarios la cual le permita adicionar, eliminar y controlar el ingreso y salida de los artículos por medio de registros sobre quién y cuándo ha sido dicho manejo, también se tiene en cuenta alertas para notificar acerca de las existencias del inventario en respuesta a la compra venta de los artículos en la bodega del inventario de la Empresa de pc's**
+**El objetivo de este proyecto es el desarrollo de un aplicativo de inventarios de pc's que permita a los usuarios la cual le permita adicionar, eliminar y controlar el ingreso y salida de los artículos por medio de registros sobre quién y cuándo ha sido dicho manejo, también se tiene en cuenta alertas para notificar acerca de las existencias del inventario en respuesta a la compra venta de los productos en la bodega del inventario de la Empresa de pc's**
 
 **Sera desarrollado por Haider carrascal, estudiante de ingeniería de sistemas de la universidad central para comunicarse lo pueden realizar por el correo Hcarrascalt@ucentral.edu.co.**
 
